@@ -1,0 +1,1 @@
+Move over the portrait to push the drones aside.
